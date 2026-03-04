@@ -1,0 +1,32 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{527AF481-6DDD-B5E7-DB6B-BE4929919EBA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.UOS.Encrypt", "Unity.UOS.Encrypt.csproj", "{AFE78B2D-EBBD-7B25-0B80-97DB8EBA19FB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{7E4FE6A8-6AC1-1B0A-78B3-AB6FB3F1F577}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{527AF481-6DDD-B5E7-DB6B-BE4929919EBA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{527AF481-6DDD-B5E7-DB6B-BE4929919EBA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{527AF481-6DDD-B5E7-DB6B-BE4929919EBA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{527AF481-6DDD-B5E7-DB6B-BE4929919EBA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AFE78B2D-EBBD-7B25-0B80-97DB8EBA19FB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AFE78B2D-EBBD-7B25-0B80-97DB8EBA19FB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AFE78B2D-EBBD-7B25-0B80-97DB8EBA19FB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AFE78B2D-EBBD-7B25-0B80-97DB8EBA19FB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7E4FE6A8-6AC1-1B0A-78B3-AB6FB3F1F577}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7E4FE6A8-6AC1-1B0A-78B3-AB6FB3F1F577}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7E4FE6A8-6AC1-1B0A-78B3-AB6FB3F1F577}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7E4FE6A8-6AC1-1B0A-78B3-AB6FB3F1F577}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

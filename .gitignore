@@ -5,16 +5,11 @@
 *.userosscache
 *.sln.docstates
 
-
+# Unity ºËÐÄºöÂÔ
 Library/
 Temp/
+Obj/
 Logs/
-UserSettings/
-Packages/
-*.sln
-*.csproj
-*.sln
-*.userprefs
-*.unityproj
-*.DS_Store
-
+Assets/StreamingAssets/
+ProjectSettings/ProjectVersion.txt
+Packages/packages-lock.json
