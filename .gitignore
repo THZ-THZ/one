@@ -1,0 +1,20 @@
+# Visual Studio 相关（必加）
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+
+Library/
+Temp/
+Logs/
+UserSettings/
+Packages/
+*.sln
+*.csproj
+*.sln
+*.userprefs
+*.unityproj
+*.DS_Store
+

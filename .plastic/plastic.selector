@@ -1,0 +1,4 @@
+repository "one@tj_unity_5d3619c2255e81f21b16@cloud.cn"
+  path "/"
+    br "/main"
+    co "/main"
